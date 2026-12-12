@@ -14,44 +14,44 @@
       "vttFile": "01-xiaoyao-you.vtt",
       "segments": [
         {
+          "passageId": "01-xiaoyao-you-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 15
         },
         {
-          "label": "第3节",
+          "passageId": "01-xiaoyao-you-2",
+          "label": "第2节",
           "startSec": 44
         },
         {
-          "label": "第4节",
+          "passageId": "01-xiaoyao-you-3",
+          "label": "第3节",
           "startSec": 62
         },
         {
-          "label": "第5节",
+          "passageId": "01-xiaoyao-you-4",
+          "label": "第4节",
           "startSec": 101
         },
         {
-          "label": "第6节",
+          "passageId": "01-xiaoyao-you-5",
+          "label": "第5节",
           "startSec": 133
         },
         {
-          "label": "第7节",
+          "passageId": "01-xiaoyao-you-6",
+          "label": "第6节",
           "startSec": 172
         },
         {
-          "label": "第8节",
+          "passageId": "01-xiaoyao-you-7",
+          "label": "第7节",
           "startSec": 199
         },
         {
-          "label": "第9节",
+          "passageId": "01-xiaoyao-you-8",
+          "label": "第8节",
           "startSec": 227
-        },
-        {
-          "label": "第10节",
-          "startSec": 248
         }
       ]
     },

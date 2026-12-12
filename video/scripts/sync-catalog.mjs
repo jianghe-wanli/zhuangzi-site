@@ -35,11 +35,13 @@ export function syncVideoCatalog() {
         videoFile: `${ch.id}.mp4`,
         posterFile: `${ch.id}.jpg`,
         vttFile: `${ch.id}.vtt`,
-        segments: (meta.chapters || []).map((seg, i) => ({
-          passageId: seg.passageId,
-          label: `第${i + 1}节`,
-          startSec: Math.round(seg.startSec || 0),
-        })),
+        segments: (meta.chapters || [])
+          .filter((seg) => seg.id !== "intro" && seg.id !== "outro")
+          .map((seg, i) => ({
+            passageId: seg.id || seg.passageId,
+            label: `第${i + 1}节`,
+            startSec: Math.round(seg.startSec || 0),
+          })),
       };
     } else {
       chapters[ch.id] = {
