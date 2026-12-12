@@ -137,3 +137,29 @@ export const ReadingRoute = z.object({
   chapters: z.array(z.string()),
   color: z.string(),
 });
+
+export const ChapterVideoCatalog = z.object({
+  baseUrl: z.string().url(),
+  totalChapters: z.number().int().positive(),
+  readyCount: z.number().int().nonnegative(),
+  chapters: z.record(
+    z.string(),
+    z.object({
+      chapterId: z.string().min(1),
+      title: z.string().min(1),
+      ready: z.boolean(),
+      durationSec: z.number().nonnegative(),
+      sizeMB: z.number().nonnegative(),
+      videoFile: z.string().min(1),
+      posterFile: z.string().min(1),
+      vttFile: z.string().min(1),
+      segments: z.array(
+        z.object({
+          passageId: z.string().min(1).optional(),
+          label: z.string().min(1),
+          startSec: z.number().nonnegative(),
+        })
+      ),
+    })
+  ),
+});

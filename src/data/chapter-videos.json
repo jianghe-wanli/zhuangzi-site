@@ -1,0 +1,411 @@
+{
+  "baseUrl": "https://zhuangzi-videos.pages.dev",
+  "totalChapters": 33,
+  "readyCount": 1,
+  "chapters": {
+    "01-xiaoyao-you": {
+      "chapterId": "01-xiaoyao-you",
+      "title": "逍遥游",
+      "ready": true,
+      "durationSec": 276,
+      "sizeMB": 22.59,
+      "videoFile": "01-xiaoyao-you.mp4",
+      "posterFile": "01-xiaoyao-you.jpg",
+      "vttFile": "01-xiaoyao-you.vtt",
+      "segments": [
+        {
+          "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
+          "startSec": 15
+        },
+        {
+          "label": "第3节",
+          "startSec": 44
+        },
+        {
+          "label": "第4节",
+          "startSec": 62
+        },
+        {
+          "label": "第5节",
+          "startSec": 101
+        },
+        {
+          "label": "第6节",
+          "startSec": 133
+        },
+        {
+          "label": "第7节",
+          "startSec": 172
+        },
+        {
+          "label": "第8节",
+          "startSec": 199
+        },
+        {
+          "label": "第9节",
+          "startSec": 227
+        },
+        {
+          "label": "第10节",
+          "startSec": 248
+        }
+      ]
+    },
+    "02-qiwu-lun": {
+      "chapterId": "02-qiwu-lun",
+      "title": "齐物论",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "02-qiwu-lun.mp4",
+      "posterFile": "02-qiwu-lun.jpg",
+      "vttFile": "02-qiwu-lun.vtt",
+      "segments": []
+    },
+    "03-yangsheng-zhu": {
+      "chapterId": "03-yangsheng-zhu",
+      "title": "养生主",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "03-yangsheng-zhu.mp4",
+      "posterFile": "03-yangsheng-zhu.jpg",
+      "vttFile": "03-yangsheng-zhu.vtt",
+      "segments": []
+    },
+    "04-renjian-shi": {
+      "chapterId": "04-renjian-shi",
+      "title": "人间世",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "04-renjian-shi.mp4",
+      "posterFile": "04-renjian-shi.jpg",
+      "vttFile": "04-renjian-shi.vtt",
+      "segments": []
+    },
+    "05-dechong-fu": {
+      "chapterId": "05-dechong-fu",
+      "title": "德充符",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "05-dechong-fu.mp4",
+      "posterFile": "05-dechong-fu.jpg",
+      "vttFile": "05-dechong-fu.vtt",
+      "segments": []
+    },
+    "06-dazong-shi": {
+      "chapterId": "06-dazong-shi",
+      "title": "大宗师",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "06-dazong-shi.mp4",
+      "posterFile": "06-dazong-shi.jpg",
+      "vttFile": "06-dazong-shi.vtt",
+      "segments": []
+    },
+    "07-yingdi-wang": {
+      "chapterId": "07-yingdi-wang",
+      "title": "应帝王",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "07-yingdi-wang.mp4",
+      "posterFile": "07-yingdi-wang.jpg",
+      "vttFile": "07-yingdi-wang.vtt",
+      "segments": []
+    },
+    "08-pianmu": {
+      "chapterId": "08-pianmu",
+      "title": "骈拇",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "08-pianmu.mp4",
+      "posterFile": "08-pianmu.jpg",
+      "vttFile": "08-pianmu.vtt",
+      "segments": []
+    },
+    "09-mati": {
+      "chapterId": "09-mati",
+      "title": "马蹄",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "09-mati.mp4",
+      "posterFile": "09-mati.jpg",
+      "vttFile": "09-mati.vtt",
+      "segments": []
+    },
+    "10-quqie": {
+      "chapterId": "10-quqie",
+      "title": "胠箧",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "10-quqie.mp4",
+      "posterFile": "10-quqie.jpg",
+      "vttFile": "10-quqie.vtt",
+      "segments": []
+    },
+    "11-zaiyou": {
+      "chapterId": "11-zaiyou",
+      "title": "在宥",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "11-zaiyou.mp4",
+      "posterFile": "11-zaiyou.jpg",
+      "vttFile": "11-zaiyou.vtt",
+      "segments": []
+    },
+    "12-tiandi": {
+      "chapterId": "12-tiandi",
+      "title": "天地",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "12-tiandi.mp4",
+      "posterFile": "12-tiandi.jpg",
+      "vttFile": "12-tiandi.vtt",
+      "segments": []
+    },
+    "13-tiandao": {
+      "chapterId": "13-tiandao",
+      "title": "天道",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "13-tiandao.mp4",
+      "posterFile": "13-tiandao.jpg",
+      "vttFile": "13-tiandao.vtt",
+      "segments": []
+    },
+    "14-tianyun": {
+      "chapterId": "14-tianyun",
+      "title": "天运",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "14-tianyun.mp4",
+      "posterFile": "14-tianyun.jpg",
+      "vttFile": "14-tianyun.vtt",
+      "segments": []
+    },
+    "15-keyi": {
+      "chapterId": "15-keyi",
+      "title": "刻意",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "15-keyi.mp4",
+      "posterFile": "15-keyi.jpg",
+      "vttFile": "15-keyi.vtt",
+      "segments": []
+    },
+    "16-shanxing": {
+      "chapterId": "16-shanxing",
+      "title": "缮性",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "16-shanxing.mp4",
+      "posterFile": "16-shanxing.jpg",
+      "vttFile": "16-shanxing.vtt",
+      "segments": []
+    },
+    "17-qiushui": {
+      "chapterId": "17-qiushui",
+      "title": "秋水",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "17-qiushui.mp4",
+      "posterFile": "17-qiushui.jpg",
+      "vttFile": "17-qiushui.vtt",
+      "segments": []
+    },
+    "18-zhile": {
+      "chapterId": "18-zhile",
+      "title": "至乐",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "18-zhile.mp4",
+      "posterFile": "18-zhile.jpg",
+      "vttFile": "18-zhile.vtt",
+      "segments": []
+    },
+    "19-dasheng": {
+      "chapterId": "19-dasheng",
+      "title": "达生",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "19-dasheng.mp4",
+      "posterFile": "19-dasheng.jpg",
+      "vttFile": "19-dasheng.vtt",
+      "segments": []
+    },
+    "20-shanmu": {
+      "chapterId": "20-shanmu",
+      "title": "山木",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "20-shanmu.mp4",
+      "posterFile": "20-shanmu.jpg",
+      "vttFile": "20-shanmu.vtt",
+      "segments": []
+    },
+    "21-tianzifang": {
+      "chapterId": "21-tianzifang",
+      "title": "田子方",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "21-tianzifang.mp4",
+      "posterFile": "21-tianzifang.jpg",
+      "vttFile": "21-tianzifang.vtt",
+      "segments": []
+    },
+    "22-zhibeiyou": {
+      "chapterId": "22-zhibeiyou",
+      "title": "知北游",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "22-zhibeiyou.mp4",
+      "posterFile": "22-zhibeiyou.jpg",
+      "vttFile": "22-zhibeiyou.vtt",
+      "segments": []
+    },
+    "23-gengsangchu": {
+      "chapterId": "23-gengsangchu",
+      "title": "庚桑楚",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "23-gengsangchu.mp4",
+      "posterFile": "23-gengsangchu.jpg",
+      "vttFile": "23-gengsangchu.vtt",
+      "segments": []
+    },
+    "24-xuwugui": {
+      "chapterId": "24-xuwugui",
+      "title": "徐无鬼",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "24-xuwugui.mp4",
+      "posterFile": "24-xuwugui.jpg",
+      "vttFile": "24-xuwugui.vtt",
+      "segments": []
+    },
+    "25-zeyang": {
+      "chapterId": "25-zeyang",
+      "title": "则阳",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "25-zeyang.mp4",
+      "posterFile": "25-zeyang.jpg",
+      "vttFile": "25-zeyang.vtt",
+      "segments": []
+    },
+    "26-waiwu": {
+      "chapterId": "26-waiwu",
+      "title": "外物",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "26-waiwu.mp4",
+      "posterFile": "26-waiwu.jpg",
+      "vttFile": "26-waiwu.vtt",
+      "segments": []
+    },
+    "27-yuyan": {
+      "chapterId": "27-yuyan",
+      "title": "寓言",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "27-yuyan.mp4",
+      "posterFile": "27-yuyan.jpg",
+      "vttFile": "27-yuyan.vtt",
+      "segments": []
+    },
+    "28-rangwang": {
+      "chapterId": "28-rangwang",
+      "title": "让王",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "28-rangwang.mp4",
+      "posterFile": "28-rangwang.jpg",
+      "vttFile": "28-rangwang.vtt",
+      "segments": []
+    },
+    "29-daozhi": {
+      "chapterId": "29-daozhi",
+      "title": "盗跖",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "29-daozhi.mp4",
+      "posterFile": "29-daozhi.jpg",
+      "vttFile": "29-daozhi.vtt",
+      "segments": []
+    },
+    "30-shuojian": {
+      "chapterId": "30-shuojian",
+      "title": "说剑",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "30-shuojian.mp4",
+      "posterFile": "30-shuojian.jpg",
+      "vttFile": "30-shuojian.vtt",
+      "segments": []
+    },
+    "31-yufu": {
+      "chapterId": "31-yufu",
+      "title": "渔父",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "31-yufu.mp4",
+      "posterFile": "31-yufu.jpg",
+      "vttFile": "31-yufu.vtt",
+      "segments": []
+    },
+    "32-lieyukou": {
+      "chapterId": "32-lieyukou",
+      "title": "列御寇",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "32-lieyukou.mp4",
+      "posterFile": "32-lieyukou.jpg",
+      "vttFile": "32-lieyukou.vtt",
+      "segments": []
+    },
+    "33-tianxia": {
+      "chapterId": "33-tianxia",
+      "title": "天下",
+      "ready": false,
+      "durationSec": 0,
+      "sizeMB": 0,
+      "videoFile": "33-tianxia.mp4",
+      "posterFile": "33-tianxia.jpg",
+      "vttFile": "33-tianxia.vtt",
+      "segments": []
+    }
+  }
+}

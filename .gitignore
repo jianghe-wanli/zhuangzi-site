@@ -68,3 +68,12 @@ screenshots/
 /.cache/
 .eslintcache
 .lighthouseci/
+
+# Remotion 视频工程构建产物与依赖
+/video/node_modules/
+/video/out/
+/video/dist-pages/
+/video/public/generated/
+/video/public/fonts/
+/video/public/paintings/
+/video/.cache/

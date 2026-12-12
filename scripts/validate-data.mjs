@@ -16,6 +16,7 @@ import { z } from "zod";
 
 import {
   Chapter,
+  ChapterVideoCatalog,
   Concept,
   ConcordanceWord,
   Fable,
@@ -69,6 +70,7 @@ check("concordance.json", readJson("concordance.json").words, zArrayOf(Concordan
 check("timeline.json", readJson("timeline.json"), zArrayOf(TimelineEntry));
 check("map-locations.json", readJson("map-locations.json"), zArrayOf(MapLocation));
 check("reading-routes.json", readJson("reading-routes.json").routes, zArrayOf(ReadingRoute));
+check("chapter-videos.json", readJson("chapter-videos.json"), ChapterVideoCatalog);
 
 if (failures.length > 0) {
   console.error(`\n❌ 数据校验失败 ${failures.length} 项：${failures.join("、")}`);

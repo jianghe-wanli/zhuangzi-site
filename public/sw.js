@@ -305,8 +305,8 @@ self.addEventListener("fetch", (event) => {
   // AI 代理绝不缓存；sw.js 自身交给浏览器的更新检查
   if (url.pathname.startsWith("/api/") || url.pathname === "/sw.js") return;
 
-  // Range 请求不走缓存（缓存里只有完整响应）
-  if (request.headers.has("range")) return;
+  // Range 请求与视频/字幕流不走缓存（缓存里只有完整响应，且大体积媒体会冲爆配额）
+  if (request.headers.has("range") || /\.(mp4|webm|vtt)$/i.test(url.pathname)) return;
 
   // 1) 内容哈希命名的构建产物 → Cache-First，跨版本保留
   if (url.pathname.startsWith("/_next/static/")) {

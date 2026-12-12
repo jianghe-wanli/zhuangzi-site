@@ -41,9 +41,10 @@
   # 不设 Reporting-Endpoints / report-to：本站没有可接收并留存违规报告的后端。
   #
   # script-src-attr 'none'：禁止 onclick= / onerror= 这类内联事件属性（React 不使用它们）。
-  # img-src:     高德瓦片(webrd0{1-4}.is.autonavi.com)；地图标记图标已自托管
-  # connect-src: api.deepseek.com (BYOK AI) + 高德瓦片
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://webrd01.is.autonavi.com https://webrd02.is.autonavi.com https://webrd03.is.autonavi.com https://webrd04.is.autonavi.com; connect-src 'self' https://api.deepseek.com https://webrd01.is.autonavi.com https://webrd02.is.autonavi.com https://webrd03.is.autonavi.com https://webrd04.is.autonavi.com; font-src 'self'; media-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
+  # img-src:     高德瓦片(webrd0{1-4}.is.autonavi.com) + 独立视频 Pages 封面；地图标记图标已自托管
+  # connect-src: api.deepseek.com (BYOK AI) + 高德瓦片 + 独立视频 Pages 字幕(.vtt)
+  # media-src:   本站 + 独立视频 Cloudflare Pages (zhuangzi-videos.pages.dev)
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://zhuangzi-videos.pages.dev https://webrd01.is.autonavi.com https://webrd02.is.autonavi.com https://webrd03.is.autonavi.com https://webrd04.is.autonavi.com; connect-src 'self' https://zhuangzi-videos.pages.dev https://api.deepseek.com https://webrd01.is.autonavi.com https://webrd02.is.autonavi.com https://webrd03.is.autonavi.com https://webrd04.is.autonavi.com; font-src 'self'; media-src 'self' https://zhuangzi-videos.pages.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
 
 # ──────────────────────────────────────────
 # 内容哈希命名的静态资源 — 永久不可变
