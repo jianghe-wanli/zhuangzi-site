@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://zhuangzi-videos.pages.dev",
   "totalChapters": 33,
-  "readyCount": 1,
+  "readyCount": 3,
   "chapters": {
     "01-xiaoyao-you": {
       "chapterId": "01-xiaoyao-you",
@@ -58,24 +58,106 @@
     "02-qiwu-lun": {
       "chapterId": "02-qiwu-lun",
       "title": "齐物论",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 294,
+      "sizeMB": 18.52,
       "videoFile": "02-qiwu-lun.mp4",
       "posterFile": "02-qiwu-lun.jpg",
       "vttFile": "02-qiwu-lun.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "02-qiwu-lun-1",
+          "label": "第1节",
+          "startSec": 16
+        },
+        {
+          "passageId": "02-qiwu-lun-2",
+          "label": "第2节",
+          "startSec": 45
+        },
+        {
+          "passageId": "02-qiwu-lun-3",
+          "label": "第3节",
+          "startSec": 78
+        },
+        {
+          "passageId": "02-qiwu-lun-4",
+          "label": "第4节",
+          "startSec": 111
+        },
+        {
+          "passageId": "02-qiwu-lun-5",
+          "label": "第5节",
+          "startSec": 141
+        },
+        {
+          "passageId": "02-qiwu-lun-6",
+          "label": "第6节",
+          "startSec": 168
+        },
+        {
+          "passageId": "02-qiwu-lun-7",
+          "label": "第7节",
+          "startSec": 203
+        },
+        {
+          "passageId": "02-qiwu-lun-8",
+          "label": "第8节",
+          "startSec": 236
+        }
+      ]
     },
     "03-yangsheng-zhu": {
       "chapterId": "03-yangsheng-zhu",
       "title": "养生主",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 292,
+      "sizeMB": 21.32,
       "videoFile": "03-yangsheng-zhu.mp4",
       "posterFile": "03-yangsheng-zhu.jpg",
       "vttFile": "03-yangsheng-zhu.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "03-yangsheng-zhu-1",
+          "label": "第1节",
+          "startSec": 14
+        },
+        {
+          "passageId": "03-yangsheng-zhu-2",
+          "label": "第2节",
+          "startSec": 48
+        },
+        {
+          "passageId": "03-yangsheng-zhu-3",
+          "label": "第3节",
+          "startSec": 89
+        },
+        {
+          "passageId": "03-yangsheng-zhu-4",
+          "label": "第4节",
+          "startSec": 118
+        },
+        {
+          "passageId": "03-yangsheng-zhu-5",
+          "label": "第5节",
+          "startSec": 147
+        },
+        {
+          "passageId": "03-yangsheng-zhu-6",
+          "label": "第6节",
+          "startSec": 173
+        },
+        {
+          "passageId": "03-yangsheng-zhu-7",
+          "label": "第7节",
+          "startSec": 203
+        },
+        {
+          "passageId": "03-yangsheng-zhu-8",
+          "label": "第8节",
+          "startSec": 238
+        }
+      ]
     },
     "04-renjian-shi": {
       "chapterId": "04-renjian-shi",
