@@ -1,5 +1,13 @@
 import { execFileSync } from "node:child_process";
-import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -156,6 +164,18 @@ function main() {
     `/*\n  Access-Control-Allow-Origin: *\n  Cross-Origin-Resource-Policy: cross-origin\n  Cache-Control: public, max-age=31536000, immutable\n`,
     "utf8"
   );
+  writeFileSync(
+    join(distDir, "_routes.json"),
+    JSON.stringify({ version: 1, include: ["/*"], exclude: [] }, null, 2) + "\n",
+    "utf8"
+  );
+  const sizes = {};
+  for (const f of readdirSync(distDir)) {
+    if (f.endsWith(".mp4")) {
+      sizes[f] = statSync(join(distDir, f)).size;
+    }
+  }
+  writeFileSync(join(distDir, "sizes.json"), JSON.stringify(sizes, null, 2) + "\n", "utf8");
 
   console.log(
     `[done] ${chapterId}: ${outMp4} (${(sizeBytes / 1024 / 1024).toFixed(2)} MB), poster: ${outPoster}`
