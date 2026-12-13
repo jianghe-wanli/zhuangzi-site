@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://zhuangzi-videos.pages.dev",
   "totalChapters": 33,
-  "readyCount": 3,
+  "readyCount": 7,
   "chapters": {
     "01-xiaoyao-you": {
       "chapterId": "01-xiaoyao-you",
@@ -14,44 +14,44 @@
       "vttFile": "01-xiaoyao-you.vtt",
       "segments": [
         {
-          "passageId": "01-xiaoyao-you-1",
           "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
           "startSec": 15
         },
         {
-          "passageId": "01-xiaoyao-you-2",
-          "label": "第2节",
+          "label": "第3节",
           "startSec": 44
         },
         {
-          "passageId": "01-xiaoyao-you-3",
-          "label": "第3节",
+          "label": "第4节",
           "startSec": 62
         },
         {
-          "passageId": "01-xiaoyao-you-4",
-          "label": "第4节",
+          "label": "第5节",
           "startSec": 101
         },
         {
-          "passageId": "01-xiaoyao-you-5",
-          "label": "第5节",
+          "label": "第6节",
           "startSec": 133
         },
         {
-          "passageId": "01-xiaoyao-you-6",
-          "label": "第6节",
+          "label": "第7节",
           "startSec": 172
         },
         {
-          "passageId": "01-xiaoyao-you-7",
-          "label": "第7节",
+          "label": "第8节",
           "startSec": 199
         },
         {
-          "passageId": "01-xiaoyao-you-8",
-          "label": "第8节",
+          "label": "第9节",
           "startSec": 227
+        },
+        {
+          "label": "第10节",
+          "startSec": 248
         }
       ]
     },
@@ -66,44 +66,44 @@
       "vttFile": "02-qiwu-lun.vtt",
       "segments": [
         {
-          "passageId": "02-qiwu-lun-1",
           "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
           "startSec": 16
         },
         {
-          "passageId": "02-qiwu-lun-2",
-          "label": "第2节",
+          "label": "第3节",
           "startSec": 45
         },
         {
-          "passageId": "02-qiwu-lun-3",
-          "label": "第3节",
+          "label": "第4节",
           "startSec": 78
         },
         {
-          "passageId": "02-qiwu-lun-4",
-          "label": "第4节",
+          "label": "第5节",
           "startSec": 111
         },
         {
-          "passageId": "02-qiwu-lun-5",
-          "label": "第5节",
+          "label": "第6节",
           "startSec": 141
         },
         {
-          "passageId": "02-qiwu-lun-6",
-          "label": "第6节",
+          "label": "第7节",
           "startSec": 168
         },
         {
-          "passageId": "02-qiwu-lun-7",
-          "label": "第7节",
+          "label": "第8节",
           "startSec": 203
         },
         {
-          "passageId": "02-qiwu-lun-8",
-          "label": "第8节",
+          "label": "第9节",
           "startSec": 236
+        },
+        {
+          "label": "第10节",
+          "startSec": 267
         }
       ]
     },
@@ -118,90 +118,250 @@
       "vttFile": "03-yangsheng-zhu.vtt",
       "segments": [
         {
-          "passageId": "03-yangsheng-zhu-1",
           "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
           "startSec": 14
         },
         {
-          "passageId": "03-yangsheng-zhu-2",
-          "label": "第2节",
+          "label": "第3节",
           "startSec": 48
         },
         {
-          "passageId": "03-yangsheng-zhu-3",
-          "label": "第3节",
+          "label": "第4节",
           "startSec": 89
         },
         {
-          "passageId": "03-yangsheng-zhu-4",
-          "label": "第4节",
+          "label": "第5节",
           "startSec": 118
         },
         {
-          "passageId": "03-yangsheng-zhu-5",
-          "label": "第5节",
+          "label": "第6节",
           "startSec": 147
         },
         {
-          "passageId": "03-yangsheng-zhu-6",
-          "label": "第6节",
+          "label": "第7节",
           "startSec": 173
         },
         {
-          "passageId": "03-yangsheng-zhu-7",
-          "label": "第7节",
+          "label": "第8节",
           "startSec": 203
         },
         {
-          "passageId": "03-yangsheng-zhu-8",
-          "label": "第8节",
+          "label": "第9节",
           "startSec": 238
+        },
+        {
+          "label": "第10节",
+          "startSec": 268
         }
       ]
     },
     "04-renjian-shi": {
       "chapterId": "04-renjian-shi",
       "title": "人间世",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 287,
+      "sizeMB": 18.04,
       "videoFile": "04-renjian-shi.mp4",
       "posterFile": "04-renjian-shi.jpg",
       "vttFile": "04-renjian-shi.vtt",
-      "segments": []
+      "segments": [
+        {
+          "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
+          "startSec": 15
+        },
+        {
+          "label": "第3节",
+          "startSec": 46
+        },
+        {
+          "label": "第4节",
+          "startSec": 75
+        },
+        {
+          "label": "第5节",
+          "startSec": 107
+        },
+        {
+          "label": "第6节",
+          "startSec": 136
+        },
+        {
+          "label": "第7节",
+          "startSec": 164
+        },
+        {
+          "label": "第8节",
+          "startSec": 195
+        },
+        {
+          "label": "第9节",
+          "startSec": 225
+        },
+        {
+          "label": "第10节",
+          "startSec": 253
+        }
+      ]
     },
     "05-dechong-fu": {
       "chapterId": "05-dechong-fu",
       "title": "德充符",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 276,
+      "sizeMB": 20.05,
       "videoFile": "05-dechong-fu.mp4",
       "posterFile": "05-dechong-fu.jpg",
       "vttFile": "05-dechong-fu.vtt",
-      "segments": []
+      "segments": [
+        {
+          "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
+          "startSec": 16
+        },
+        {
+          "label": "第3节",
+          "startSec": 43
+        },
+        {
+          "label": "第4节",
+          "startSec": 72
+        },
+        {
+          "label": "第5节",
+          "startSec": 101
+        },
+        {
+          "label": "第6节",
+          "startSec": 131
+        },
+        {
+          "label": "第7节",
+          "startSec": 161
+        },
+        {
+          "label": "第8节",
+          "startSec": 192
+        },
+        {
+          "label": "第9节",
+          "startSec": 226
+        },
+        {
+          "label": "第10节",
+          "startSec": 252
+        }
+      ]
     },
     "06-dazong-shi": {
       "chapterId": "06-dazong-shi",
       "title": "大宗师",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 308,
+      "sizeMB": 20.99,
       "videoFile": "06-dazong-shi.mp4",
       "posterFile": "06-dazong-shi.jpg",
       "vttFile": "06-dazong-shi.vtt",
-      "segments": []
+      "segments": [
+        {
+          "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
+          "startSec": 17
+        },
+        {
+          "label": "第3节",
+          "startSec": 45
+        },
+        {
+          "label": "第4节",
+          "startSec": 86
+        },
+        {
+          "label": "第5节",
+          "startSec": 126
+        },
+        {
+          "label": "第6节",
+          "startSec": 168
+        },
+        {
+          "label": "第7节",
+          "startSec": 202
+        },
+        {
+          "label": "第8节",
+          "startSec": 227
+        },
+        {
+          "label": "第9节",
+          "startSec": 260
+        },
+        {
+          "label": "第10节",
+          "startSec": 284
+        }
+      ]
     },
     "07-yingdi-wang": {
       "chapterId": "07-yingdi-wang",
       "title": "应帝王",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 292,
+      "sizeMB": 20.21,
       "videoFile": "07-yingdi-wang.mp4",
       "posterFile": "07-yingdi-wang.jpg",
       "vttFile": "07-yingdi-wang.vtt",
-      "segments": []
+      "segments": [
+        {
+          "label": "第1节",
+          "startSec": 0
+        },
+        {
+          "label": "第2节",
+          "startSec": 19
+        },
+        {
+          "label": "第3节",
+          "startSec": 56
+        },
+        {
+          "label": "第4节",
+          "startSec": 86
+        },
+        {
+          "label": "第5节",
+          "startSec": 119
+        },
+        {
+          "label": "第6节",
+          "startSec": 156
+        },
+        {
+          "label": "第7节",
+          "startSec": 199
+        },
+        {
+          "label": "第8节",
+          "startSec": 233
+        },
+        {
+          "label": "第9节",
+          "startSec": 267
+        }
+      ]
     },
     "08-pianmu": {
       "chapterId": "08-pianmu",
