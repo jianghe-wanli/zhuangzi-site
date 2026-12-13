@@ -11,15 +11,23 @@
  * upstream reader as soon as the range ends.
  */
 
-let sizesPromise = null;
+let cachedSizes = null;
 
 async function getSizes(env, origin) {
-  if (!sizesPromise) {
-    sizesPromise = env.ASSETS.fetch(new Request(`${origin}/sizes.json`))
-      .then((r) => (r.ok ? r.json() : {}))
-      .catch(() => ({}));
+  if (cachedSizes) return cachedSizes;
+  try {
+    const r = await env.ASSETS.fetch(new Request(`${origin}/sizes.json`));
+    if (r.ok) {
+      const data = await r.json();
+      if (data && typeof data === "object") {
+        cachedSizes = data;
+        return cachedSizes;
+      }
+    }
+  } catch {
+    // Fall through to empty map; do not cache failed/canceled lookups.
   }
-  return sizesPromise;
+  return {};
 }
 
 function parseRange(rangeHeader, total) {
