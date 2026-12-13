@@ -14,44 +14,44 @@
       "vttFile": "01-xiaoyao-you.vtt",
       "segments": [
         {
+          "passageId": "01-xiaoyao-you-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 15
         },
         {
-          "label": "第3节",
+          "passageId": "01-xiaoyao-you-2",
+          "label": "第2节",
           "startSec": 44
         },
         {
-          "label": "第4节",
+          "passageId": "01-xiaoyao-you-3",
+          "label": "第3节",
           "startSec": 62
         },
         {
-          "label": "第5节",
+          "passageId": "01-xiaoyao-you-4",
+          "label": "第4节",
           "startSec": 101
         },
         {
-          "label": "第6节",
+          "passageId": "01-xiaoyao-you-5",
+          "label": "第5节",
           "startSec": 133
         },
         {
-          "label": "第7节",
+          "passageId": "01-xiaoyao-you-6",
+          "label": "第6节",
           "startSec": 172
         },
         {
-          "label": "第8节",
+          "passageId": "01-xiaoyao-you-7",
+          "label": "第7节",
           "startSec": 199
         },
         {
-          "label": "第9节",
+          "passageId": "01-xiaoyao-you-8",
+          "label": "第8节",
           "startSec": 227
-        },
-        {
-          "label": "第10节",
-          "startSec": 248
         }
       ]
     },
@@ -66,44 +66,44 @@
       "vttFile": "02-qiwu-lun.vtt",
       "segments": [
         {
+          "passageId": "02-qiwu-lun-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 16
         },
         {
-          "label": "第3节",
+          "passageId": "02-qiwu-lun-2",
+          "label": "第2节",
           "startSec": 45
         },
         {
-          "label": "第4节",
+          "passageId": "02-qiwu-lun-3",
+          "label": "第3节",
           "startSec": 78
         },
         {
-          "label": "第5节",
+          "passageId": "02-qiwu-lun-4",
+          "label": "第4节",
           "startSec": 111
         },
         {
-          "label": "第6节",
+          "passageId": "02-qiwu-lun-5",
+          "label": "第5节",
           "startSec": 141
         },
         {
-          "label": "第7节",
+          "passageId": "02-qiwu-lun-6",
+          "label": "第6节",
           "startSec": 168
         },
         {
-          "label": "第8节",
+          "passageId": "02-qiwu-lun-7",
+          "label": "第7节",
           "startSec": 203
         },
         {
-          "label": "第9节",
+          "passageId": "02-qiwu-lun-8",
+          "label": "第8节",
           "startSec": 236
-        },
-        {
-          "label": "第10节",
-          "startSec": 267
         }
       ]
     },
@@ -118,44 +118,44 @@
       "vttFile": "03-yangsheng-zhu.vtt",
       "segments": [
         {
+          "passageId": "03-yangsheng-zhu-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 14
         },
         {
-          "label": "第3节",
+          "passageId": "03-yangsheng-zhu-2",
+          "label": "第2节",
           "startSec": 48
         },
         {
-          "label": "第4节",
+          "passageId": "03-yangsheng-zhu-3",
+          "label": "第3节",
           "startSec": 89
         },
         {
-          "label": "第5节",
+          "passageId": "03-yangsheng-zhu-4",
+          "label": "第4节",
           "startSec": 118
         },
         {
-          "label": "第6节",
+          "passageId": "03-yangsheng-zhu-5",
+          "label": "第5节",
           "startSec": 147
         },
         {
-          "label": "第7节",
+          "passageId": "03-yangsheng-zhu-6",
+          "label": "第6节",
           "startSec": 173
         },
         {
-          "label": "第8节",
+          "passageId": "03-yangsheng-zhu-7",
+          "label": "第7节",
           "startSec": 203
         },
         {
-          "label": "第9节",
+          "passageId": "03-yangsheng-zhu-8",
+          "label": "第8节",
           "startSec": 238
-        },
-        {
-          "label": "第10节",
-          "startSec": 268
         }
       ]
     },
@@ -170,44 +170,44 @@
       "vttFile": "04-renjian-shi.vtt",
       "segments": [
         {
+          "passageId": "04-renjian-shi-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 15
         },
         {
-          "label": "第3节",
+          "passageId": "04-renjian-shi-2",
+          "label": "第2节",
           "startSec": 46
         },
         {
-          "label": "第4节",
+          "passageId": "04-renjian-shi-3",
+          "label": "第3节",
           "startSec": 75
         },
         {
-          "label": "第5节",
+          "passageId": "04-renjian-shi-4",
+          "label": "第4节",
           "startSec": 107
         },
         {
-          "label": "第6节",
+          "passageId": "04-renjian-shi-5",
+          "label": "第5节",
           "startSec": 136
         },
         {
-          "label": "第7节",
+          "passageId": "04-renjian-shi-6",
+          "label": "第6节",
           "startSec": 164
         },
         {
-          "label": "第8节",
+          "passageId": "04-renjian-shi-7",
+          "label": "第7节",
           "startSec": 195
         },
         {
-          "label": "第9节",
+          "passageId": "04-renjian-shi-8",
+          "label": "第8节",
           "startSec": 225
-        },
-        {
-          "label": "第10节",
-          "startSec": 253
         }
       ]
     },
@@ -222,44 +222,44 @@
       "vttFile": "05-dechong-fu.vtt",
       "segments": [
         {
+          "passageId": "05-dechong-fu-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 16
         },
         {
-          "label": "第3节",
+          "passageId": "05-dechong-fu-2",
+          "label": "第2节",
           "startSec": 43
         },
         {
-          "label": "第4节",
+          "passageId": "05-dechong-fu-3",
+          "label": "第3节",
           "startSec": 72
         },
         {
-          "label": "第5节",
+          "passageId": "05-dechong-fu-4",
+          "label": "第4节",
           "startSec": 101
         },
         {
-          "label": "第6节",
+          "passageId": "05-dechong-fu-5",
+          "label": "第5节",
           "startSec": 131
         },
         {
-          "label": "第7节",
+          "passageId": "05-dechong-fu-6",
+          "label": "第6节",
           "startSec": 161
         },
         {
-          "label": "第8节",
+          "passageId": "05-dechong-fu-7",
+          "label": "第7节",
           "startSec": 192
         },
         {
-          "label": "第9节",
+          "passageId": "05-dechong-fu-8",
+          "label": "第8节",
           "startSec": 226
-        },
-        {
-          "label": "第10节",
-          "startSec": 252
         }
       ]
     },
@@ -274,44 +274,44 @@
       "vttFile": "06-dazong-shi.vtt",
       "segments": [
         {
+          "passageId": "06-dazong-shi-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 17
         },
         {
-          "label": "第3节",
+          "passageId": "06-dazong-shi-2",
+          "label": "第2节",
           "startSec": 45
         },
         {
-          "label": "第4节",
+          "passageId": "06-dazong-shi-3",
+          "label": "第3节",
           "startSec": 86
         },
         {
-          "label": "第5节",
+          "passageId": "06-dazong-shi-4",
+          "label": "第4节",
           "startSec": 126
         },
         {
-          "label": "第6节",
+          "passageId": "06-dazong-shi-5",
+          "label": "第5节",
           "startSec": 168
         },
         {
-          "label": "第7节",
+          "passageId": "06-dazong-shi-6",
+          "label": "第6节",
           "startSec": 202
         },
         {
-          "label": "第8节",
+          "passageId": "06-dazong-shi-7",
+          "label": "第7节",
           "startSec": 227
         },
         {
-          "label": "第9节",
+          "passageId": "06-dazong-shi-8",
+          "label": "第8节",
           "startSec": 260
-        },
-        {
-          "label": "第10节",
-          "startSec": 284
         }
       ]
     },
@@ -326,40 +326,39 @@
       "vttFile": "07-yingdi-wang.vtt",
       "segments": [
         {
+          "passageId": "07-yingdi-wang-1",
           "label": "第1节",
-          "startSec": 0
-        },
-        {
-          "label": "第2节",
           "startSec": 19
         },
         {
-          "label": "第3节",
+          "passageId": "07-yingdi-wang-2",
+          "label": "第2节",
           "startSec": 56
         },
         {
-          "label": "第4节",
+          "passageId": "07-yingdi-wang-3",
+          "label": "第3节",
           "startSec": 86
         },
         {
-          "label": "第5节",
+          "passageId": "07-yingdi-wang-4",
+          "label": "第4节",
           "startSec": 119
         },
         {
-          "label": "第6节",
+          "passageId": "07-yingdi-wang-5",
+          "label": "第5节",
           "startSec": 156
         },
         {
-          "label": "第7节",
+          "passageId": "07-yingdi-wang-6",
+          "label": "第6节",
           "startSec": 199
         },
         {
-          "label": "第8节",
+          "passageId": "07-yingdi-wang-7",
+          "label": "第7节",
           "startSec": 233
-        },
-        {
-          "label": "第9节",
-          "startSec": 267
         }
       ]
     },
