@@ -30,6 +30,23 @@ async function getSizes(env, origin) {
   return {};
 }
 
+function matchesIfRange(ifRangeHeader, responseHeaders) {
+  const value = ifRangeHeader.trim();
+  if (!value) return false;
+  if (value.startsWith("W/") || value.startsWith("w/")) {
+    return false;
+  }
+  if (value.startsWith('"')) {
+    const etag = responseHeaders.get("ETag")?.trim();
+    return Boolean(etag && !etag.startsWith("W/") && !etag.startsWith("w/") && etag === value);
+  }
+  const lastModified = responseHeaders.get("Last-Modified");
+  if (!lastModified) return false;
+  const reqTime = Date.parse(value);
+  const resTime = Date.parse(lastModified);
+  return Number.isFinite(reqTime) && Number.isFinite(resTime) && reqTime === resTime;
+}
+
 function parseRange(rangeHeader, total) {
   const match = /^bytes=(\d*)-(\d*)$/i.exec(rangeHeader.trim());
   if (!match) return null;
@@ -85,6 +102,15 @@ export async function onRequest(context) {
   const assetRes = await env.ASSETS.fetch(new Request(request.url, { method: "GET" }));
   if (!assetRes.ok || !assetRes.body) {
     return assetRes;
+  }
+
+  const ifRangeHeader = request.headers.get("If-Range");
+  if (ifRangeHeader && !matchesIfRange(ifRangeHeader, assetRes.headers)) {
+    const headers = new Headers(assetRes.headers);
+    headers.set("Accept-Ranges", "bytes");
+    headers.set("Access-Control-Allow-Origin", "*");
+    headers.set("Cross-Origin-Resource-Policy", "cross-origin");
+    return new Response(assetRes.body, { status: assetRes.status, headers });
   }
 
   const fileName = url.pathname.replace(/^\/+/, "");
