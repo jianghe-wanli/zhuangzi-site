@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://zhuangzi-videos.pages.dev",
   "totalChapters": 33,
-  "readyCount": 7,
+  "readyCount": 22,
   "chapters": {
     "01-xiaoyao-you": {
       "chapterId": "01-xiaoyao-you",
@@ -365,167 +365,502 @@
     "08-pianmu": {
       "chapterId": "08-pianmu",
       "title": "骈拇",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 171,
+      "sizeMB": 15.58,
       "videoFile": "08-pianmu.mp4",
       "posterFile": "08-pianmu.jpg",
       "vttFile": "08-pianmu.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "08-pianmu-1",
+          "label": "第1节",
+          "startSec": 14
+        },
+        {
+          "passageId": "08-pianmu-2",
+          "label": "第2节",
+          "startSec": 47
+        },
+        {
+          "passageId": "08-pianmu-3",
+          "label": "第3节",
+          "startSec": 82
+        },
+        {
+          "passageId": "08-pianmu-4",
+          "label": "第4节",
+          "startSec": 118
+        }
+      ]
     },
     "09-mati": {
       "chapterId": "09-mati",
       "title": "马蹄",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 146,
+      "sizeMB": 11.76,
       "videoFile": "09-mati.mp4",
       "posterFile": "09-mati.jpg",
       "vttFile": "09-mati.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "09-mati-1",
+          "label": "第1节",
+          "startSec": 15
+        },
+        {
+          "passageId": "09-mati-2",
+          "label": "第2节",
+          "startSec": 48
+        },
+        {
+          "passageId": "09-mati-3",
+          "label": "第3节",
+          "startSec": 84
+        }
+      ]
     },
     "10-quqie": {
       "chapterId": "10-quqie",
       "title": "胠箧",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 219,
+      "sizeMB": 20.72,
       "videoFile": "10-quqie.mp4",
       "posterFile": "10-quqie.jpg",
       "vttFile": "10-quqie.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "10-quqie-1",
+          "label": "第1节",
+          "startSec": 15
+        },
+        {
+          "passageId": "10-quqie-2",
+          "label": "第2节",
+          "startSec": 53
+        },
+        {
+          "passageId": "10-quqie-3",
+          "label": "第3节",
+          "startSec": 88
+        },
+        {
+          "passageId": "10-quqie-4",
+          "label": "第4节",
+          "startSec": 128
+        },
+        {
+          "passageId": "10-quqie-5",
+          "label": "第5节",
+          "startSec": 159
+        }
+      ]
     },
     "11-zaiyou": {
       "chapterId": "11-zaiyou",
       "title": "在宥",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 164,
+      "sizeMB": 15.02,
       "videoFile": "11-zaiyou.mp4",
       "posterFile": "11-zaiyou.jpg",
       "vttFile": "11-zaiyou.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "11-zaiyou-1",
+          "label": "第1节",
+          "startSec": 13
+        },
+        {
+          "passageId": "11-zaiyou-2",
+          "label": "第2节",
+          "startSec": 45
+        },
+        {
+          "passageId": "11-zaiyou-3",
+          "label": "第3节",
+          "startSec": 72
+        },
+        {
+          "passageId": "11-zaiyou-4",
+          "label": "第4节",
+          "startSec": 97
+        }
+      ]
     },
     "12-tiandi": {
       "chapterId": "12-tiandi",
       "title": "天地",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 224,
+      "sizeMB": 21.06,
       "videoFile": "12-tiandi.mp4",
       "posterFile": "12-tiandi.jpg",
       "vttFile": "12-tiandi.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "12-tiandi-1",
+          "label": "第1节",
+          "startSec": 14
+        },
+        {
+          "passageId": "12-tiandi-2",
+          "label": "第2节",
+          "startSec": 53
+        },
+        {
+          "passageId": "12-tiandi-3",
+          "label": "第3节",
+          "startSec": 81
+        },
+        {
+          "passageId": "12-tiandi-4",
+          "label": "第4节",
+          "startSec": 115
+        },
+        {
+          "passageId": "12-tiandi-5",
+          "label": "第5节",
+          "startSec": 155
+        }
+      ]
     },
     "13-tiandao": {
       "chapterId": "13-tiandao",
       "title": "天道",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 186,
+      "sizeMB": 20.3,
       "videoFile": "13-tiandao.mp4",
       "posterFile": "13-tiandao.jpg",
       "vttFile": "13-tiandao.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "13-tiandao-1",
+          "label": "第1节",
+          "startSec": 16
+        },
+        {
+          "passageId": "13-tiandao-2",
+          "label": "第2节",
+          "startSec": 52
+        },
+        {
+          "passageId": "13-tiandao-3",
+          "label": "第3节",
+          "startSec": 89
+        },
+        {
+          "passageId": "13-tiandao-4",
+          "label": "第4节",
+          "startSec": 122
+        }
+      ]
     },
     "14-tianyun": {
       "chapterId": "14-tianyun",
       "title": "天运",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 178,
+      "sizeMB": 16.66,
       "videoFile": "14-tianyun.mp4",
       "posterFile": "14-tianyun.jpg",
       "vttFile": "14-tianyun.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "14-tianyun-1",
+          "label": "第1节",
+          "startSec": 15
+        },
+        {
+          "passageId": "14-tianyun-2",
+          "label": "第2节",
+          "startSec": 51
+        },
+        {
+          "passageId": "14-tianyun-3",
+          "label": "第3节",
+          "startSec": 82
+        },
+        {
+          "passageId": "14-tianyun-4",
+          "label": "第4节",
+          "startSec": 113
+        }
+      ]
     },
     "15-keyi": {
       "chapterId": "15-keyi",
       "title": "刻意",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 189,
+      "sizeMB": 17.65,
       "videoFile": "15-keyi.mp4",
       "posterFile": "15-keyi.jpg",
       "vttFile": "15-keyi.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "15-keyi-1",
+          "label": "第1节",
+          "startSec": 13
+        },
+        {
+          "passageId": "15-keyi-2",
+          "label": "第2节",
+          "startSec": 49
+        },
+        {
+          "passageId": "15-keyi-3",
+          "label": "第3节",
+          "startSec": 92
+        },
+        {
+          "passageId": "15-keyi-4",
+          "label": "第4节",
+          "startSec": 125
+        }
+      ]
     },
     "16-shanxing": {
       "chapterId": "16-shanxing",
       "title": "缮性",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 145,
+      "sizeMB": 11.32,
       "videoFile": "16-shanxing.mp4",
       "posterFile": "16-shanxing.jpg",
       "vttFile": "16-shanxing.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "16-shanxing-1",
+          "label": "第1节",
+          "startSec": 13
+        },
+        {
+          "passageId": "16-shanxing-2",
+          "label": "第2节",
+          "startSec": 52
+        },
+        {
+          "passageId": "16-shanxing-3",
+          "label": "第3节",
+          "startSec": 75
+        }
+      ]
     },
     "17-qiushui": {
       "chapterId": "17-qiushui",
       "title": "秋水",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 259,
+      "sizeMB": 23.27,
       "videoFile": "17-qiushui.mp4",
       "posterFile": "17-qiushui.jpg",
       "vttFile": "17-qiushui.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "17-qiushui-1",
+          "label": "第1节",
+          "startSec": 17
+        },
+        {
+          "passageId": "17-qiushui-2",
+          "label": "第2节",
+          "startSec": 45
+        },
+        {
+          "passageId": "17-qiushui-3",
+          "label": "第3节",
+          "startSec": 74
+        },
+        {
+          "passageId": "17-qiushui-4",
+          "label": "第4节",
+          "startSec": 110
+        },
+        {
+          "passageId": "17-qiushui-5",
+          "label": "第5节",
+          "startSec": 138
+        },
+        {
+          "passageId": "17-qiushui-6",
+          "label": "第6节",
+          "startSec": 172
+        },
+        {
+          "passageId": "17-qiushui-7",
+          "label": "第7节",
+          "startSec": 204
+        }
+      ]
     },
     "18-zhile": {
       "chapterId": "18-zhile",
       "title": "至乐",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 172,
+      "sizeMB": 15.36,
       "videoFile": "18-zhile.mp4",
       "posterFile": "18-zhile.jpg",
       "vttFile": "18-zhile.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "18-zhile-1",
+          "label": "第1节",
+          "startSec": 14
+        },
+        {
+          "passageId": "18-zhile-2",
+          "label": "第2节",
+          "startSec": 52
+        },
+        {
+          "passageId": "18-zhile-3",
+          "label": "第3节",
+          "startSec": 83
+        },
+        {
+          "passageId": "18-zhile-4",
+          "label": "第4节",
+          "startSec": 112
+        }
+      ]
     },
     "19-dasheng": {
       "chapterId": "19-dasheng",
       "title": "达生",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 174,
+      "sizeMB": 17,
       "videoFile": "19-dasheng.mp4",
       "posterFile": "19-dasheng.jpg",
       "vttFile": "19-dasheng.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "19-dasheng-1",
+          "label": "第1节",
+          "startSec": 17
+        },
+        {
+          "passageId": "19-dasheng-2",
+          "label": "第2节",
+          "startSec": 47
+        },
+        {
+          "passageId": "19-dasheng-3",
+          "label": "第3节",
+          "startSec": 83
+        },
+        {
+          "passageId": "19-dasheng-4",
+          "label": "第4节",
+          "startSec": 112
+        }
+      ]
     },
     "20-shanmu": {
       "chapterId": "20-shanmu",
       "title": "山木",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 144,
+      "sizeMB": 11.35,
       "videoFile": "20-shanmu.mp4",
       "posterFile": "20-shanmu.jpg",
       "vttFile": "20-shanmu.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "20-shanmu-1",
+          "label": "第1节",
+          "startSec": 14
+        },
+        {
+          "passageId": "20-shanmu-2",
+          "label": "第2节",
+          "startSec": 52
+        },
+        {
+          "passageId": "20-shanmu-3",
+          "label": "第3节",
+          "startSec": 85
+        }
+      ]
     },
     "21-tianzifang": {
       "chapterId": "21-tianzifang",
       "title": "田子方",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 225,
+      "sizeMB": 21.01,
       "videoFile": "21-tianzifang.mp4",
       "posterFile": "21-tianzifang.jpg",
       "vttFile": "21-tianzifang.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "21-tianzifang-1",
+          "label": "第1节",
+          "startSec": 16
+        },
+        {
+          "passageId": "21-tianzifang-2",
+          "label": "第2节",
+          "startSec": 53
+        },
+        {
+          "passageId": "21-tianzifang-3",
+          "label": "第3节",
+          "startSec": 84
+        },
+        {
+          "passageId": "21-tianzifang-4",
+          "label": "第4节",
+          "startSec": 124
+        },
+        {
+          "passageId": "21-tianzifang-5",
+          "label": "第5节",
+          "startSec": 154
+        }
+      ]
     },
     "22-zhibeiyou": {
       "chapterId": "22-zhibeiyou",
       "title": "知北游",
-      "ready": false,
-      "durationSec": 0,
-      "sizeMB": 0,
+      "ready": true,
+      "durationSec": 216,
+      "sizeMB": 21.7,
       "videoFile": "22-zhibeiyou.mp4",
       "posterFile": "22-zhibeiyou.jpg",
       "vttFile": "22-zhibeiyou.vtt",
-      "segments": []
+      "segments": [
+        {
+          "passageId": "22-zhibeiyou-1",
+          "label": "第1节",
+          "startSec": 17
+        },
+        {
+          "passageId": "22-zhibeiyou-2",
+          "label": "第2节",
+          "startSec": 43
+        },
+        {
+          "passageId": "22-zhibeiyou-3",
+          "label": "第3节",
+          "startSec": 78
+        },
+        {
+          "passageId": "22-zhibeiyou-4",
+          "label": "第4节",
+          "startSec": 108
+        },
+        {
+          "passageId": "22-zhibeiyou-5",
+          "label": "第5节",
+          "startSec": 146
+        }
+      ]
     },
     "23-gengsangchu": {
       "chapterId": "23-gengsangchu",
