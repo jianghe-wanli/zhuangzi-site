@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Ma Shan Zheng";
+  src: url("../public/fonts/calligraphy/MaShanZheng-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "ZCOOL XiaoWei";
+  src: url("../public/fonts/calligraphy/ZCOOLXiaoWei-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}

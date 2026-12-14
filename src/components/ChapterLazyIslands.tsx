@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import type { ResolvedChapterVideo } from "@/lib/chapter-videos";
+import { formatVideoDuration } from "@/lib/chapter-videos";
 import { subscribePassageClass } from "@/lib/passage-dom";
 import { useLazyComponent } from "@/lib/use-lazy-component";
 
@@ -135,6 +137,62 @@ export function AnnotationSlot({ chapterId, passageId }: { chapterId: string; pa
   return (
     <div ref={ref} className="annotation-panel">
       {Panel && <Panel chapterId={chapterId} passageId={passageId} />}
+    </div>
+  );
+}
+
+/* ---------- 篇章精讲视频播放器（ChapterVideoPlayer） ---------- */
+
+const loadChapterVideoPlayer = () => import("./ChapterVideoPlayer");
+
+/**
+ * 篇首轻量视频入口：默认只渲染一枚按钮（零首屏视频资源请求），
+ * 点击后才懒加载播放器弹窗组件。
+ */
+export function ChapterVideoTriggerLazy({ video }: { video: ResolvedChapterVideo }) {
+  const [Player, loadPlayer] = useLazyComponent(loadChapterVideoPlayer);
+  const [open, setOpen] = useState(false);
+
+  const durationLabel = video.durationSec > 0 ? formatVideoDuration(video.durationSec) : "约 4 分钟";
+
+  return (
+    <div className="mb-8 flex items-center justify-between gap-3 rounded-lg border border-[var(--border-light)] bg-[var(--bg-secondary)]/55 px-4 py-2.5">
+      <div className="flex items-center gap-2.5 min-w-0">
+        <span
+          aria-hidden="true"
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-accent-vermilion)]/12 text-[var(--color-accent-vermilion)] text-xs"
+        >
+          ▶
+        </span>
+        <div className="min-w-0">
+          <div className="text-sm font-serif text-[var(--text-primary)] truncate">
+            本篇水墨原文精讲视频
+          </div>
+          <div className="text-xs text-[var(--text-muted)]">
+            {video.ready
+              ? `原文诵读 · 译注拆解 · ${durationLabel}`
+              : "水墨精讲制作中 · 敬请期待"}
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        disabled={!video.ready}
+        onClick={() => {
+          setOpen(true);
+          loadPlayer();
+        }}
+        className={`shrink-0 rounded-md px-3.5 py-1.5 text-xs font-medium transition-colors ${
+          video.ready
+            ? "bg-[var(--color-accent-vermilion)] text-white hover:opacity-90 cursor-pointer"
+            : "bg-[var(--border-light)] text-[var(--text-muted)] cursor-not-allowed"
+        }`}
+      >
+        {video.ready ? "观看视频" : "待发布"}
+      </button>
+
+      {open && Player && <Player video={video} onClose={() => setOpen(false)} />}
     </div>
   );
 }

@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { ScholarMarginNotesLazy, SelectionPopoverLazy } from "@/components/ChapterLazyIslands";
+import {
+  ChapterVideoTriggerLazy,
+  ScholarMarginNotesLazy,
+  SelectionPopoverLazy,
+} from "@/components/ChapterLazyIslands";
 import ChapterTOC from "@/components/ChapterTOC";
 import KeyboardNav from "@/components/KeyboardNav";
 import PassageView from "@/components/PassageView";
@@ -11,6 +15,7 @@ import SentenceSyncController from "@/components/SentenceSyncController";
 import StaticBlock from "@/components/StaticBlock";
 import WordTooltipLayer from "@/components/WordTooltip";
 import { chapters } from "@/data/chapters";
+import { getChapterVideo } from "@/lib/chapter-videos";
 import { getAdjacentChapters } from "@/lib/chapters";
 import { getPassageKaojuFangMap, getPassageKaojuMap } from "@/lib/kaoju";
 import { canonicalUrl, ogImageFor, SITE_NAME } from "@/lib/site";
@@ -69,6 +74,7 @@ export default async function ChapterPage({ params }: Props) {
   const passageKaojuFangMap = getPassageKaojuFangMap(chapter.id);
   const allConcepts = chapterConceptIds(chapter);
   const passageCount = chapter.passages.length;
+  const chapterVideo = getChapterVideo(chapter.id);
 
   // 目录条目在服务端裁剪为 id + 短标题：原实现把整篇章节对象传给
   // 客户端 ChapterTOC，导致原文/译文/注疏全文被序列化进 RSC 载荷。
@@ -101,6 +107,9 @@ export default async function ChapterPage({ params }: Props) {
       <div className="chapter-content-container max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 pb-24 sm:pb-14">
         {/* 篇首 + 题解 */}
         <StaticBlock src={src} rev={rev} id="head" />
+
+        {/* 章节水墨精讲视频入口（懒加载播放器，零首屏媒体请求） */}
+        {chapterVideo && <ChapterVideoTriggerLazy video={chapterVideo} />}
 
         {/* Passages */}
         <div className="vertical-content">
